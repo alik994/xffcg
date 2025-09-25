@@ -19,7 +19,7 @@ def ask_ai(message):
 
 
     data = {
-        "model": "meta-llama/Llama-3.2-90B-Vision-Instruct",
+        "model": "meta-llama/Llama-3.2-90B-Vision-Instruct",# тут можно заменить ии модель
         "messages": [
             {"role": "system", "content": "You are a helpful assistant."},
             {"role": "user", "content": message.text}
